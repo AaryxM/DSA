@@ -19,7 +19,7 @@ public class selection_sort {
             lowest_val_index = last_sorted_index;
 
             //now actually iterating through the elements
-            for(int i = last_sorted_index; i<arr.length; i++){
+            for(int i = last_sorted_index+1; i<arr.length; i++){
 
                 steps++; //comparision step
 
